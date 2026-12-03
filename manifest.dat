@@ -7,7 +7,7 @@
     "discord": "RikuVRC",
     "icon": "https://rikuvrc.github.io/author-data/icon.png"
   },
-  languages: [
+  "languages": [
     { "code": "en", "name": "English" },
     { "code": "ja", "name": "日本語" },
     { "code": "es", "name": "Español" },
